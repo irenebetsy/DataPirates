@@ -110,8 +110,4 @@ CREATE TABLE IF NOT EXISTS "PasswordResets" (
     "CreatedAt" TIMESTAMP NOT NULL DEFAULT NOW()
 );
 
--- Sample admin user so you can log in right away.
--- Password is hashed with bcrypt - the plaintext is still "Admin@123".
-INSERT INTO "Users" ("Name", "Email", "Password")
-VALUES ('Captain Admin', 'admin@datapirates.com', '$2a$10$wekbCcUpsCDQDKRHznoyyOtTgTnMyR6R.G0wN3ikE8YDpRodqSfBq')
-ON CONFLICT ("Email") DO NOTHING;
+
